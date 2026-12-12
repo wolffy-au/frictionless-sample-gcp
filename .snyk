@@ -1,0 +1,13 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  96c554a0-90f7-4a4b-8665-a8ccbb59c2b7:
+    - public/app.js:
+        reason: >-
+          Reviewed 2026-12-12: false positive. tx.get(ref) is a Firestore
+          document read (firebase-firestore.js), not SQL. No SQL exists in this
+          codebase; access is governed by firestore.rules. Re-review in a month.
+        expires: 2027-01-12T00:00:00.000Z
+        created: 2026-12-12T01:51:27.412Z
+patch: {}
