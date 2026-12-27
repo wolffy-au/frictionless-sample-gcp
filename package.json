@@ -5,6 +5,6 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "firebase-tools": "^15.37.0"
+    "firebase-tools": "^16.0.1"
   }
 }
